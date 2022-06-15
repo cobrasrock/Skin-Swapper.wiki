@@ -1,4 +1,4 @@
-This page serves to explain some of the options that can be found in the [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu) config.
+This page serves to explain the options that can be found in the [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu) config.
 
 **General**
 * Skin Menu Render Type: _3d_ allows for a 3d render of the selected skin in the Skin Swapper Menu. _2d_ renders the selected skin in 2d. Adjusting the setting to 2d may help with mod incompatibilities.
