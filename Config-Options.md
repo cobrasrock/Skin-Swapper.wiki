@@ -13,4 +13,5 @@ This page serves to explain some of the options that can be found in the [Mod Me
 * Skin Options Menu: This determines the Skin Swapper button location in the "Skin Customization" screen.
 * Multiplayer Menu: This determines the Skin Swapper button location in the Multiplayer Menu.
 * Multiplayer Menu: This determines the Skin Swapper button location in the Singleplayer Menu.
+
 _left_ displays the button of the upper-left of the menu, _center_ displays the button in the upper-center of the menu, _right_ displays the button in the upper-right of the menu.
