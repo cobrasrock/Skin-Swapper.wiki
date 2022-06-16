@@ -5,11 +5,11 @@
 * **Force Re-Log:** When enabled, Skin Swapper will automatically re-log you if you are connected to a server to allow for other players to see the changes to your skin.
 * **Show Download Screen:** Enables or disables the button leading to the download screen.
 
-# **Offline Mode Options**
+# **Offline Mode**
 * **Enable Offline Mode:** When in offline mode, changes to your skin will not be able to be seen by other players. When in online mode, other players will be able to see your changed skin.
 * **Show Offline Mode Toggle:** When enabled, it allows you to toggle between Online and Offline Mode within the Skin Swapper Menu.
 
-# **Button Location Options**
+# **Button Location**
 * **Skin Options Menu:** This determines the Skin Swapper button location in the "Skin Customization" screen.
 * **Multiplayer Menu:** This determines the Skin Swapper button location in the Multiplayer Menu.
 * **Multiplayer Menu:** This determines the Skin Swapper button location in the Singleplayer Menu.
