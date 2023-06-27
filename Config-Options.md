@@ -4,6 +4,7 @@
 * **Skin Menu Render Type:** _3d_ allows for a 3d render of the selected skin in the Skin Swapper Menu. _2d_ renders the selected skin in 2d. Adjusting the setting to 2d may help with mod incompatibilities.
 * **Force Re-Log:** When enabled, Skin Swapper will automatically re-log you if you are connected to a server to allow for other players to see the changes to your skin.
 * **Show Download Screen:** Enables or disables the button leading to the download screen.
+* **Show Armor:** Shows armor/items if previewing skins in a world.
 
 # **Offline Mode**
 * **Enable Offline Mode:** When in offline mode, changes to your skin will not be able to be seen by other players. When in online mode, other players will be able to see your changed skin.
